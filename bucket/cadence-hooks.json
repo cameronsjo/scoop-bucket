@@ -1,13 +1,13 @@
 {
-    "version": "0.153.0",
+    "version": "0.154.0",
     "description": "Compiled Claude Code hooks for cadence, guardrails, rules, and obsidian plugins",
     "homepage": "https://github.com/cameronsjo/cadence-hooks",
     "license": "BSL-1.1",
     "notes": "Cadence's hooks dispatch through .sh wrappers that Claude Code runs via Git Bash on Windows. Install Git for Windows and keep bash on PATH, or the guards never fire.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cameronsjo/cadence-hooks/releases/download/v0.153.0/cadence-hooks-v0.153.0-windows-x86_64.zip",
-            "hash": "8af1faf14efd994719e702024c9810622980e9d5fa801b16e38105376b375f65",
+            "url": "https://github.com/cameronsjo/cadence-hooks/releases/download/v0.154.0/cadence-hooks-v0.154.0-windows-x86_64.zip",
+            "hash": "78d27773607ad4593d899c39737ec5e4ed70d4e39e802c3744f39394a2f999e8",
             "bin": "cadence-hooks.exe"
         }
     },
